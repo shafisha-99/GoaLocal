@@ -1,0 +1,13 @@
+{
+  "name": "goalocal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A community-built discovery marketplace concept for products made in Goa.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
